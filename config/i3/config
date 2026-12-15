@@ -56,7 +56,6 @@ bindsym $mod+Shift+d exec --no-startup-id ~/.config/rofi/launchers/type-1/launch
 bindsym $mod+slash exec --no-startup-id ~/.config/rofi/scripts/i3-keys.sh
 bindsym $mod+c exec --no-startup-id zed
 bindsym $mod+e exec --no-startup-id env GTK_THEME=Mint-Y-Dark nemo
-bindsym $mod+Shift+s exec --no-startup-id gtk-launch chrome-hphpimimlhklaoeiafgfegadiijlgkgi-Profile_3
 
 # Kill focused window
 bindsym $mod+q kill
