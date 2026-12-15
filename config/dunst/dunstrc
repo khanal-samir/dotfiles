@@ -23,7 +23,7 @@
     font = Iosevka Nerd Font 10
     line_height = 2
     markup = full
-    format = "<span size='x-small' foreground='#6D8895'>%a</span>\n<b>%s</b>\n%b"
+    format = "<span size='x-small' foreground='#7F849C'>%a</span>\n<b>%s</b>\n%b"
     alignment = left
     vertical_alignment = center
     ellipsize = end
@@ -57,26 +57,26 @@
 
 # Low: muted, thin gray left feel via darker background
 [urgency_low]
-    background = "#263035"
-    foreground = "#9E9E9E"
-    highlight = "#3F5360"
-    frame_color = "#263035"
+    background = "#181825"
+    foreground = "#A6ADC8"
+    highlight = "#45475A"
+    frame_color = "#181825"
     timeout = 4
 
 # Normal: forest dark with cyan accent title
 [urgency_normal]
-    background = "#212B30"
-    foreground = "#C4C7C5"
-    highlight = "#4DD0E1"
-    frame_color = "#3F5360"
+    background = "#1E1E2E"
+    foreground = "#CDD6F4"
+    highlight = "#CBA6F7"
+    frame_color = "#45475A"
     timeout = 6
 
 # Critical: red frame, stays until clicked
 [urgency_critical]
-    background = "#2B2224"
-    foreground = "#FFFFFF"
-    frame_color = "#EC7875"
-    highlight = "#EC7875"
+    background = "#1E1E2E"
+    foreground = "#CDD6F4"
+    frame_color = "#F38BA8"
+    highlight = "#F38BA8"
     timeout = 0
 
 # One sound per notification

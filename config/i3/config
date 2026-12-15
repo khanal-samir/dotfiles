@@ -210,12 +210,12 @@ exec_always --no-startup-id ~/.config/polybar/start.sh
 
 # Window colors — Forest
 # class                 border  bg      text    indicator child_border
-client.focused          #4DD0E1 #212B30 #C4C7C5 #EC407A   #4DD0E1
-client.focused_inactive #3F5360 #212B30 #9E9E9E #3F5360   #3F5360
-client.unfocused        #263035 #212B30 #6D8895 #263035   #263035
-client.urgent           #EC7875 #212B30 #FFFFFF #EC7875   #EC7875
-client.placeholder      #212B30 #212B30 #6D8895 #212B30   #212B30
-client.background       #212B30
+client.focused          #CBA6F7 #1E1E2E #CDD6F4 #F5C2E7   #CBA6F7
+client.focused_inactive #45475A #1E1E2E #A6ADC8 #45475A   #45475A
+client.unfocused        #313244 #1E1E2E #7F849C #313244   #313244
+client.urgent           #F38BA8 #1E1E2E #F38BA8 #F38BA8   #F38BA8
+client.placeholder      #1E1E2E #1E1E2E #7F849C #1E1E2E   #1E1E2E
+client.background       #1E1E2E
 
 # Default i3bar disabled because Polybar is used
 # bar {

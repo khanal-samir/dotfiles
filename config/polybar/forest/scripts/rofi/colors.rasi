@@ -2,9 +2,9 @@
 
 * {
   al:   #00000000;
-  bg:   #212B30D9;
-  bga:  #263035CC;
-  fg:   #C4C7C5FF;
-  ac:   #EC407AFF;
-  se:   #4DD0E1FF;
+  bg:   #1E1E2EE6;
+  bga:  #313244CC;
+  fg:   #CDD6F4FF;
+  ac:   #CBA6F7FF;
+  se:   #89B4FAFF;
 }
