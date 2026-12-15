@@ -4,7 +4,7 @@ live_config_reload = true
 import = ["~/.config/alacritty/theme.toml"]
 
 [window]
-opacity = 1.0
+opacity = 0.88
 padding = { x = 16, y = 14 }
 dynamic_padding = true
 decorations = "None"
