@@ -50,12 +50,12 @@ default_orientation horizontal
 for_window [class=".*"] border pixel 2
 
 # Apps
-bindsym $mod+Return exec --no-startup-id alacritty
-bindsym $mod+b exec --no-startup-id ~/.config/i3/scripts/browser.sh
+bindsym $mod+Return exec --no-startup-id ~/.config/i3/scripts/launch.sh alacritty
+bindsym $mod+b exec --no-startup-id ~/.config/i3/scripts/launch.sh browser
 bindsym $mod+d exec --no-startup-id ~/.config/rofi/launchers/type-3/launcher.sh
 bindsym $mod+Shift+d exec --no-startup-id ~/.config/rofi/launchers/type-1/launcher.sh
 bindsym $mod+slash exec --no-startup-id ~/.config/rofi/scripts/i3-keys.sh
-bindsym $mod+c exec --no-startup-id zed
+bindsym $mod+c exec --no-startup-id ~/.config/i3/scripts/launch.sh zed
 bindsym $mod+e exec --no-startup-id env GTK_THEME=Mint-Y-Dark nemo
 
 # Kill focused window
