@@ -62,16 +62,16 @@ bindsym $mod+q kill
 bindsym $mod+Shift+q kill
 
 # Focus windows - Vim style
-bindsym $mod+h focus left
-bindsym $mod+j focus down
-bindsym $mod+k focus up
-bindsym $mod+l focus right
+bindsym $mod+h exec --no-startup-id ~/.config/i3/scripts/focus.sh left
+bindsym $mod+j exec --no-startup-id ~/.config/i3/scripts/focus.sh down
+bindsym $mod+k exec --no-startup-id ~/.config/i3/scripts/focus.sh up
+bindsym $mod+l exec --no-startup-id ~/.config/i3/scripts/focus.sh right
 
 # Focus windows - Arrow keys
-bindsym $mod+Left focus left
-bindsym $mod+Down focus down
-bindsym $mod+Up focus up
-bindsym $mod+Right focus right
+bindsym $mod+Left exec --no-startup-id ~/.config/i3/scripts/focus.sh left
+bindsym $mod+Down exec --no-startup-id ~/.config/i3/scripts/focus.sh down
+bindsym $mod+Up exec --no-startup-id ~/.config/i3/scripts/focus.sh up
+bindsym $mod+Right exec --no-startup-id ~/.config/i3/scripts/focus.sh right
 
 # Move focused window - Vim style
 bindsym $mod+Shift+h move left
