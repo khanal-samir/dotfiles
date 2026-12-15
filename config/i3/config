@@ -137,14 +137,14 @@ set $ws8 "8"
 set $ws9 "9"
 set $ws10 "10"
 
-# Only 2 workspaces: 1 on the top monitor, 2 on the laptop (always shown in polybar)
-workspace $ws1 output HDMI-1 eDP-1
-workspace $ws2 output eDP-1 HDMI-1
+# One workspace per monitor: i3 gives each connected monitor its own (1, 2, 3).
+# Keys 4-0 are off on purpose; uncomment them below if you ever want more.
+
 
 # Switch workspaces
 bindsym $mod+1 workspace number $ws1
 bindsym $mod+2 workspace number $ws2
-# bindsym $mod+3 workspace number $ws3
+bindsym $mod+3 workspace number $ws3
 # bindsym $mod+4 workspace number $ws4
 # bindsym $mod+5 workspace number $ws5
 # bindsym $mod+6 workspace number $ws6
@@ -156,7 +156,7 @@ bindsym $mod+2 workspace number $ws2
 # Move focused window to workspace
 bindsym $mod+Shift+1 move container to workspace number $ws1
 bindsym $mod+Shift+2 move container to workspace number $ws2
-# bindsym $mod+Shift+3 move container to workspace number $ws3
+bindsym $mod+Shift+3 move container to workspace number $ws3
 # bindsym $mod+Shift+4 move container to workspace number $ws4
 # bindsym $mod+Shift+5 move container to workspace number $ws5
 # bindsym $mod+Shift+6 move container to workspace number $ws6
@@ -168,7 +168,7 @@ bindsym $mod+Shift+2 move container to workspace number $ws2
 # Move focused window to workspace and follow it
 bindsym $mod+Control+1 move container to workspace number $ws1; workspace number $ws1
 bindsym $mod+Control+2 move container to workspace number $ws2; workspace number $ws2
-# bindsym $mod+Control+3 move container to workspace number $ws3; workspace number $ws3
+bindsym $mod+Control+3 move container to workspace number $ws3; workspace number $ws3
 # bindsym $mod+Control+4 move container to workspace number $ws4; workspace number $ws4
 # bindsym $mod+Control+5 move container to workspace number $ws5; workspace number $ws5
 # bindsym $mod+Control+6 move container to workspace number $ws6; workspace number $ws6
