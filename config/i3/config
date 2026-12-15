@@ -228,8 +228,7 @@ exec_always --no-startup-id /home/samir/.config/i3/scripts/scroll-normal.sh
 # Notification daemon
 exec_always --no-startup-id sh -c 'pkill -x dunst; dunst &'
 
-# Move the current workspace to the other monitor (HDMI is above the laptop)
-bindsym $mod+o move workspace to output next
+# Move the current workspace to the monitor above / below
 bindsym $mod+Control+Up move workspace to output up
 bindsym $mod+Control+Down move workspace to output down
 # Jump focus to the other monitor
