@@ -20,6 +20,7 @@ exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork
 
 # Network tray
 exec --no-startup-id nm-applet
+exec --no-startup-id ~/.config/i3/scripts/fix-focus.py
 
 # Volume controls
 set $refresh_i3status killall -SIGUSR1 i3status
