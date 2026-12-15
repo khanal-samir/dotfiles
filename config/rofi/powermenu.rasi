@@ -1,0 +1,36 @@
+/* Power menu — Tokyo Night */
+@import "launcher.rasi"
+
+window {
+  width: 320px;
+}
+
+mainbox {
+  children: [ inputbar, listview ];
+}
+
+inputbar {
+  children: [ prompt ];
+}
+
+prompt {
+  font: "Inter SemiBold 12";
+  text-color: @red;
+}
+
+listview {
+  lines: 5;
+}
+
+element selected.normal {
+  text-color: @red;
+  border-color: @red;
+}
+
+element-icon {
+  size: 0;
+}
+
+element-text {
+  font: "Inter Medium 12";
+}

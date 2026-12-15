@@ -1,0 +1,4 @@
+# local backups and state
+*.bak*
+*.backup*
+config/polybar/.current

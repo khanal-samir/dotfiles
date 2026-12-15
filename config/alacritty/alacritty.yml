@@ -1,0 +1,52 @@
+window:
+  opacity: 1.0
+  padding:
+    x: 12
+    y: 10
+  decorations: full
+  dynamic_title: true
+
+font:
+  size: 10.5
+  normal:
+    family: JetBrains Mono
+    style: Regular
+  bold:
+    family: JetBrains Mono
+    style: Bold
+  italic:
+    family: JetBrains Mono
+    style: Italic
+
+colors:
+  primary:
+    background: '#0D1117'
+    foreground: '#F4F6F8'
+
+  cursor:
+    text: '#0D1117'
+    cursor: '#36F1CD'
+
+  selection:
+    text: '#F4F6F8'
+    background: '#173B35'
+
+  normal:
+    black: '#0D1117'
+    red: '#EF4444'
+    green: '#10A37F'
+    yellow: '#F9E2AF'
+    blue: '#7AA2F7'
+    magenta: '#B4A7F5'
+    cyan: '#36F1CD'
+    white: '#F4F6F8'
+
+  bright:
+    black: '#4B5563'
+    red: '#F87171'
+    green: '#34D399'
+    yellow: '#FDE68A'
+    blue: '#93C5FD'
+    magenta: '#C4B5FD'
+    cyan: '#67E8F9'
+    white: '#FFFFFF'

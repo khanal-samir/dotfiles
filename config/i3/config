@@ -1,0 +1,226 @@
+# i3 config file
+# Cleaned config for Samir
+
+set $mod Mod1
+
+# Font for window titles
+font pango:Inter Medium 11
+
+# Monitors: match Cinnamon (HDMI on top @75Hz, laptop below as primary)
+exec_always --no-startup-id xrandr --output HDMI-1 --mode 1920x1080 --rate 75 --pos 0x0 --output eDP-1 --mode 1920x1080 --pos 0x1080 --primary
+
+# Scaling: match Cinnamon's 1.3x text scaling
+exec --no-startup-id sh -c 'echo "Xft.dpi: 125" | xrdb -merge'
+
+# Start XDG autostart apps
+exec --no-startup-id dex --autostart --environment i3
+
+# Lock before suspend
+exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork
+
+# Network tray
+exec --no-startup-id nm-applet
+
+# Volume controls
+set $refresh_i3status killall -SIGUSR1 i3status
+bindsym XF86AudioRaiseVolume exec --no-startup-id ~/.config/i3/scripts/osd.sh vol-up
+bindsym XF86AudioLowerVolume exec --no-startup-id ~/.config/i3/scripts/osd.sh vol-down
+bindsym XF86AudioMute exec --no-startup-id ~/.config/i3/scripts/osd.sh mute
+bindsym XF86AudioMicMute exec --no-startup-id ~/.config/i3/scripts/osd.sh mic
+bindsym XF86MonBrightnessUp exec --no-startup-id ~/.config/i3/scripts/osd.sh bri-up
+bindsym XF86MonBrightnessDown exec --no-startup-id ~/.config/i3/scripts/osd.sh bri-down
+
+# Gaps (only when 2+ windows are open)
+gaps inner 8
+gaps outer 0
+smart_gaps on
+smart_borders on
+
+# Mouse + mod for floating windows
+floating_modifier $mod
+
+# Basic window style
+default_border pixel 2
+default_floating_border pixel 2
+hide_edge_borders smart
+workspace_layout default
+
+# Remove title bars from normal windows
+for_window [class=".*"] border pixel 2
+
+# Apps
+bindsym $mod+Return exec --no-startup-id alacritty
+bindsym $mod+d exec --no-startup-id ~/.config/rofi/launchers/type-3/launcher.sh
+bindsym $mod+Shift+d exec --no-startup-id ~/.config/rofi/launchers/type-1/launcher.sh
+bindsym $mod+slash exec --no-startup-id ~/.config/rofi/scripts/i3-keys.sh
+bindsym $mod+c exec --no-startup-id zed
+bindsym $mod+e exec --no-startup-id env GTK_THEME=Mint-Y-Dark nemo
+bindsym $mod+Shift+s exec --no-startup-id gtk-launch chrome-hphpimimlhklaoeiafgfegadiijlgkgi-Profile_3
+
+# Kill focused window
+bindsym $mod+q kill
+bindsym $mod+Shift+q kill
+
+# Focus windows - Vim style
+bindsym $mod+h focus left
+bindsym $mod+j focus down
+bindsym $mod+k focus up
+bindsym $mod+l focus right
+
+# Focus windows - Arrow keys
+bindsym $mod+Left focus left
+bindsym $mod+Down focus down
+bindsym $mod+Up focus up
+bindsym $mod+Right focus right
+
+# Move focused window - Vim style
+bindsym $mod+Shift+h move left
+bindsym $mod+Shift+j move down
+bindsym $mod+Shift+k move up
+bindsym $mod+Shift+l move right
+
+# Move focused window - Arrow keys
+bindsym $mod+Shift+Left move left
+bindsym $mod+Shift+Down move down
+bindsym $mod+Shift+Up move up
+bindsym $mod+Shift+Right move right
+
+# Split direction
+bindsym $mod+v split v
+bindsym $mod+Shift+v split h
+
+# Fullscreen
+bindsym $mod+f fullscreen toggle
+
+# Borderless fullscreen
+bindsym $mod+Shift+f border none, fullscreen toggle
+
+# Border controls
+bindsym $mod+n border none
+bindsym $mod+Shift+n border pixel 2
+
+# Layout modes
+bindsym $mod+s layout stacking
+bindsym $mod+w layout tabbed
+bindsym $mod+g layout toggle split
+
+# Floating toggle
+bindsym $mod+Shift+space floating toggle
+
+# Focus between tiling and floating
+bindsym $mod+space focus mode_toggle
+
+# Focus parent container
+bindsym $mod+a focus parent
+
+# Power menu
+bindsym $mod+Shift+x exec --no-startup-id ~/.config/polybar/forest/scripts/powermenu.sh
+
+# Polybar theme picker
+bindsym $mod+t exec --no-startup-id ~/.config/polybar/pick.sh
+
+# Polybar toggle
+bindsym $mod+Shift+b exec --no-startup-id polybar-msg cmd toggle
+
+# Workspace names
+set $ws1 "1"
+set $ws2 "2"
+set $ws3 "3"
+set $ws4 "4"
+set $ws5 "5"
+set $ws6 "6"
+set $ws7 "7"
+set $ws8 "8"
+set $ws9 "9"
+set $ws10 "10"
+
+# Switch workspaces
+bindsym $mod+1 workspace number $ws1
+bindsym $mod+2 workspace number $ws2
+bindsym $mod+3 workspace number $ws3
+bindsym $mod+4 workspace number $ws4
+bindsym $mod+5 workspace number $ws5
+bindsym $mod+6 workspace number $ws6
+bindsym $mod+7 workspace number $ws7
+bindsym $mod+8 workspace number $ws8
+bindsym $mod+9 workspace number $ws9
+bindsym $mod+0 workspace number $ws10
+
+# Move focused window to workspace
+bindsym $mod+Shift+1 move container to workspace number $ws1
+bindsym $mod+Shift+2 move container to workspace number $ws2
+bindsym $mod+Shift+3 move container to workspace number $ws3
+bindsym $mod+Shift+4 move container to workspace number $ws4
+bindsym $mod+Shift+5 move container to workspace number $ws5
+bindsym $mod+Shift+6 move container to workspace number $ws6
+bindsym $mod+Shift+7 move container to workspace number $ws7
+bindsym $mod+Shift+8 move container to workspace number $ws8
+bindsym $mod+Shift+9 move container to workspace number $ws9
+bindsym $mod+Shift+0 move container to workspace number $ws10
+
+# Move focused window to workspace and follow it
+bindsym $mod+Control+1 move container to workspace number $ws1; workspace number $ws1
+bindsym $mod+Control+2 move container to workspace number $ws2; workspace number $ws2
+bindsym $mod+Control+3 move container to workspace number $ws3; workspace number $ws3
+bindsym $mod+Control+4 move container to workspace number $ws4; workspace number $ws4
+bindsym $mod+Control+5 move container to workspace number $ws5; workspace number $ws5
+bindsym $mod+Control+6 move container to workspace number $ws6; workspace number $ws6
+bindsym $mod+Control+7 move container to workspace number $ws7; workspace number $ws7
+bindsym $mod+Control+8 move container to workspace number $ws8; workspace number $ws8
+bindsym $mod+Control+9 move container to workspace number $ws9; workspace number $ws9
+bindsym $mod+Control+0 move container to workspace number $ws10; workspace number $ws10
+
+# Reload config
+bindsym $mod+Shift+c reload
+
+# Restart i3
+bindsym $mod+Shift+r restart
+
+# Exit i3
+bindsym $mod+Shift+e exec --no-startup-id ~/.config/polybar/forest/scripts/powermenu.sh
+
+# Resize mode
+mode "resize" {
+    bindsym h resize shrink width 10 px or 10 ppt
+    bindsym j resize grow height 10 px or 10 ppt
+    bindsym k resize shrink height 10 px or 10 ppt
+    bindsym l resize grow width 10 px or 10 ppt
+
+    bindsym Left resize shrink width 10 px or 10 ppt
+    bindsym Down resize grow height 10 px or 10 ppt
+    bindsym Up resize shrink height 10 px or 10 ppt
+    bindsym Right resize grow width 10 px or 10 ppt
+
+    bindsym Return mode "default"
+    bindsym Escape mode "default"
+    bindsym $mod+r mode "default"
+}
+
+bindsym $mod+r mode "resize"
+
+# Wallpaper
+exec_always --no-startup-id feh --bg-fill /home/samir/Pictures/wallpapers/wallpaper.jpeg
+
+# Picom compositor
+exec_always --no-startup-id sh -c 'pkill -x picom; picom --config /home/samir/.config/picom/picom.conf &'
+
+# Polybar
+exec_always --no-startup-id ~/.config/polybar/start.sh
+
+# Window colors — Forest
+# class                 border  bg      text    indicator child_border
+client.focused          #4DD0E1 #212B30 #C4C7C5 #EC407A   #4DD0E1
+client.focused_inactive #3F5360 #212B30 #9E9E9E #3F5360   #3F5360
+client.unfocused        #263035 #212B30 #6D8895 #263035   #263035
+client.urgent           #EC7875 #212B30 #FFFFFF #EC7875   #EC7875
+client.placeholder      #212B30 #212B30 #6D8895 #212B30   #212B30
+client.background       #212B30
+
+# Default i3bar disabled because Polybar is used
+# bar {
+#     status_command i3status
+# }
+exec_always --no-startup-id /home/samir/.config/i3/scripts/scroll-normal.sh
+
+# Notification daemon
+exec_always --no-startup-id sh -c 'pkill -x dunst; dunst &'

@@ -1,0 +1,9 @@
+/* Forest palette to match polybar forest theme */
+* {
+    background:     #212B30E6;
+    background-alt: #2C383EE6;
+    foreground:     #C4C7C5FF;
+    selected:       #4DD0E1FF;
+    active:         #61C766FF;
+    urgent:         #EC7875FF;
+}

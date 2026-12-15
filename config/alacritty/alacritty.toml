@@ -1,0 +1,53 @@
+[window]
+opacity = 1.0
+padding = { x = 14, y = 12 }
+decorations = "None"
+dynamic_title = true
+
+[font]
+size = 9.5
+
+[font.normal]
+family = "JetBrains Mono"
+style = "Regular"
+
+[font.bold]
+family = "JetBrains Mono"
+style = "Bold"
+
+[font.italic]
+family = "JetBrains Mono"
+style = "Italic"
+
+# Tokyo Night
+[colors.primary]
+background = "#212B30"
+foreground = "#C4C7C5"
+
+[colors.cursor]
+text = "#212B30"
+cursor = "#4DD0E1"
+
+[colors.selection]
+text = "CellForeground"
+background = "#3F5360"
+
+[colors.normal]
+black = "#263035"
+red = "#EC7875"
+green = "#61C766"
+yellow = "#FDD835"
+blue = "#42A5F5"
+magenta = "#BA68C8"
+cyan = "#4DD0E1"
+white = "#C4C7C5"
+
+[colors.bright]
+black = "#3F5360"
+red = "#EC7875"
+green = "#61C766"
+yellow = "#FDD835"
+blue = "#42A5F5"
+magenta = "#BA68C8"
+cyan = "#4DD0E1"
+white = "#C4C7C5"

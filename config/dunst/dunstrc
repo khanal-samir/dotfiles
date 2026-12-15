@@ -1,0 +1,85 @@
+# ─────────────────────────────────────────────
+#  Dunst — Forest (matches Polybar forest theme)
+# ─────────────────────────────────────────────
+
+[global]
+    monitor = 0
+    follow = mouse
+
+    # width x max-count - right-margin + top-margin (sits just under the bar)
+    geometry = "360x4-14+48"
+    shrink = no
+    notification_height = 0
+    separator_height = 6
+    separator_color = "#00000000"
+    padding = 14
+    horizontal_padding = 14
+    text_icon_padding = 14
+    frame_width = 2
+    transparency = 0
+    corner_radius = 0
+
+    # Text
+    font = Iosevka Nerd Font 10
+    line_height = 2
+    markup = full
+    format = "<span size='x-small' foreground='#6D8895'>%a</span>\n<b>%s</b>\n%b"
+    alignment = left
+    vertical_alignment = center
+    ellipsize = end
+    ignore_newline = no
+    word_wrap = yes
+    show_age_threshold = 60
+    indicate_hidden = yes
+    stack_duplicates = true
+    hide_duplicate_count = false
+    show_indicators = no
+
+    # Icons (left side)
+    icon_position = left
+    min_icon_size = 0
+    max_icon_size = 40
+    icon_path = /usr/share/icons/Papirus-Dark/48x48/apps:/usr/share/icons/Papirus-Dark/48x48/status:/usr/share/icons/Papirus-Dark/48x48/devices:/usr/share/icons/Papirus-Dark/48x48/actions:/usr/share/icons/Papirus-Dark/48x48/categories
+
+    # Behaviour
+    sort = yes
+    idle_threshold = 120
+    history_length = 20
+    sticky_history = yes
+    always_run_script = true
+    browser = xdg-open
+    dmenu = rofi -dmenu -p "Notifications"
+    mouse_left_click = do_action, close_current
+    mouse_middle_click = close_all
+    mouse_right_click = close_current
+    title = Dunst
+    class = Dunst
+
+# Low: muted, thin gray left feel via darker background
+[urgency_low]
+    background = "#263035"
+    foreground = "#9E9E9E"
+    highlight = "#3F5360"
+    frame_color = "#263035"
+    timeout = 4
+
+# Normal: forest dark with cyan accent title
+[urgency_normal]
+    background = "#212B30"
+    foreground = "#C4C7C5"
+    highlight = "#4DD0E1"
+    frame_color = "#3F5360"
+    timeout = 6
+
+# Critical: red frame, stays until clicked
+[urgency_critical]
+    background = "#2B2224"
+    foreground = "#FFFFFF"
+    frame_color = "#EC7875"
+    highlight = "#EC7875"
+    timeout = 0
+
+# One sound per notification
+[play_sound]
+    summary = "*"
+    script = /home/samir/.config/dunst/notify-sound.sh
