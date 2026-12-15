@@ -119,6 +119,7 @@ bindsym $mod+Shift+x exec --no-startup-id ~/.config/polybar/forest/scripts/power
 # Polybar theme picker
 bindsym $mod+t exec --no-startup-id ~/.config/polybar/pick.sh
 bindsym $mod+Shift+t exec --no-startup-id ~/.config/alacritty/pick-theme.sh
+bindsym $mod+Shift+w exec --no-startup-id ~/.config/i3/scripts/wallpaper.sh
 
 # Polybar toggle
 bindsym $mod+Shift+b exec --no-startup-id polybar-msg cmd toggle
@@ -200,7 +201,7 @@ mode "resize" {
 bindsym $mod+r mode "resize"
 
 # Wallpaper
-exec_always --no-startup-id feh --bg-fill /home/samir/Pictures/wallpapers/wallpaper.jpeg
+exec_always --no-startup-id ~/.config/i3/scripts/wallpaper.sh restore
 
 # Picom compositor
 exec_always --no-startup-id sh -c 'pkill -x picom; picom --config /home/samir/.config/picom/picom.conf &'
