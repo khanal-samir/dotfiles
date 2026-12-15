@@ -118,6 +118,7 @@ bindsym $mod+Shift+x exec --no-startup-id ~/.config/polybar/forest/scripts/power
 
 # Polybar theme picker
 bindsym $mod+t exec --no-startup-id ~/.config/polybar/pick.sh
+bindsym $mod+Shift+t exec --no-startup-id ~/.config/alacritty/pick-theme.sh
 
 # Polybar toggle
 bindsym $mod+Shift+b exec --no-startup-id polybar-msg cmd toggle

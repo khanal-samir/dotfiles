@@ -2,3 +2,4 @@
 *.bak*
 *.backup*
 config/polybar/.current
+config/alacritty/.current
