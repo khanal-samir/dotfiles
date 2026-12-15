@@ -3,3 +3,4 @@
 *.backup*
 config/polybar/.current
 config/alacritty/.current
+config/zed/settings_backup.json
