@@ -4,6 +4,8 @@ dir="$HOME/.config/polybar"
 themes=(`ls --hide="launch.sh" $dir`)
 
 launch_bar() {
+	# One launch at a time (login can trigger several at once)
+	exec 9>"${XDG_RUNTIME_DIR:-/tmp}/polybar-launch.lock"; flock 9
 	# Terminate already running bar instances
 	killall -q polybar
 
@@ -15,12 +17,12 @@ launch_bar() {
 	for m in $(polybar --list-monitors | cut -d: -f1); do
 		tray=none; [ "$m" = "$primary" ] && tray=right
 		if [[ "$style" == "hack" || "$style" == "cuts" ]]; then
-			MONITOR=$m TRAY=$tray polybar -q top -c "$dir/$style/config.ini" &
-			MONITOR=$m polybar -q bottom -c "$dir/$style/config.ini" &
+			MONITOR=$m TRAY=$tray polybar -q top -c "$dir/$style/config.ini" 9>&- &
+			MONITOR=$m polybar -q bottom -c "$dir/$style/config.ini" 9>&- &
 		elif [[ "$style" == "pwidgets" ]]; then
 			bash "$dir"/pwidgets/launch.sh --main; break
 		else
-			MONITOR=$m TRAY=$tray polybar -q main -c "$dir/$style/config.ini" &
+			MONITOR=$m TRAY=$tray polybar -q main -c "$dir/$style/config.ini" 9>&- &
 		fi
 	done
 }
