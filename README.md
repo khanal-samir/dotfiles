@@ -11,6 +11,7 @@ i3 rice on Linux Mint: **i3 4.24 · Polybar (forest) · Rofi · Picom · Dunst �
 | `config/dunst` | Notifications |
 | `config/alacritty` | Terminal |
 | `config/zed` | Zed editor (Catppuccin Mocha) |
+| `config/autorandr` | Monitor layouts per setup (office, home) |
 
 ## Install on a new machine
 ```bash

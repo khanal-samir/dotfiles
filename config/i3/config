@@ -6,8 +6,8 @@ set $mod Mod1
 # Font for window titles
 font pango:Inter Medium 11
 
-# Monitors: match Cinnamon (HDMI on top @75Hz, laptop below as primary)
-exec_always --no-startup-id xrandr --output HDMI-1 --mode 2560x1440 --rate 120 --pos 0x0 --output eDP-1 --mode 1920x1080 --pos 320x1440 --primary
+# Monitors: autorandr picks the saved layout for whatever is plugged in (profiles in ~/.config/autorandr)
+exec_always --no-startup-id autorandr --change --default vertical
 
 # Scaling: match Cinnamon's 1.3x text scaling
 exec --no-startup-id sh -c 'echo "Xft.dpi: 125" | xrdb -merge'
