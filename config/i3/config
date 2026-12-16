@@ -207,7 +207,7 @@ bindsym $mod+r mode "resize"
 exec_always --no-startup-id ~/.config/i3/scripts/wallpaper.sh restore
 
 # Picom compositor
-exec_always --no-startup-id sh -c 'pkill -x picom; picom --config /home/samir/.config/picom/picom.conf &'
+exec_always --no-startup-id ~/.config/picom/restart.sh
 
 # Polybar
 exec_always --no-startup-id ~/.config/polybar/start.sh

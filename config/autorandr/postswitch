@@ -1,4 +1,5 @@
 #!/bin/sh
-# Runs after autorandr switches monitor layout: refit the bar and wallpaper.
+# Runs after autorandr switches monitor layout: restart picom and refit the bar + wallpaper.
+i3-msg -q 'exec --no-startup-id ~/.config/picom/restart.sh'
 i3-msg -q 'exec --no-startup-id ~/.config/polybar/start.sh'
 ~/.config/i3/scripts/wallpaper.sh restore
