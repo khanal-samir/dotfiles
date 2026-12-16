@@ -224,14 +224,14 @@
   "buffer_font_fallbacks": ["Fira Code"],
   "buffer_font_family": "Fira Code",
   "show_whitespaces": "all",
-  "icon_theme": "VSCode Icons for Zed (Dark)",
+  "icon_theme": {
+    "mode": "dark",
+    "light": "VSCode Icons for Zed (Dark)",
+    "dark": "VSCode Icons for Zed (Dark)"
+  },
   "ui_font_size": 11.0,
   "buffer_font_size": 10.0,
-  "theme": {
-    "mode": "dark",
-    "light": "One Light",
-    "dark": "Catppuccin Mocha",
-  },
+  "theme": "Catppuccin Mocha",
   "semantic_tokens": "combined",
   "indent_guides": {
     "enabled": true,
