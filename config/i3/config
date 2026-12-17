@@ -58,7 +58,7 @@ bindsym $mod+slash exec --no-startup-id ~/.config/rofi/scripts/i3-keys.sh
 bindsym $mod+c exec --no-startup-id zed
 bindsym $mod+s exec --no-startup-id slack, [class="(?i)^slack$"] focus
 bindsym $mod+p exec --no-startup-id ~/.local/bin/herdr-app, [class="^herdr-app$"] focus
-bindsym $mod+e exec --no-startup-id env GTK_THEME=Mint-Y-Dark nemo
+bindsym $mod+e exec --no-startup-id env GTK_THEME=catppuccin-mocha-mauve-standard+default nemo
 
 # Kill focused window
 bindsym $mod+q kill
