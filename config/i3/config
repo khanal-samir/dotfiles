@@ -16,7 +16,7 @@ exec --no-startup-id sh -c 'echo "Xft.dpi: 125" | xrdb -merge'
 exec --no-startup-id dex --autostart --environment i3
 
 # Lock before suspend
-exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork
+exec --no-startup-id xss-lock --transfer-sleep-lock -- ~/.config/i3/scripts/lock.sh --nofork
 
 # Network tray
 exec --no-startup-id nm-applet
