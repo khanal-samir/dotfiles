@@ -4,7 +4,7 @@
 
 [global]
     monitor = 0
-    follow = mouse
+    follow = none
 
     # width x max-count - right-margin + top-margin (sits just under the bar)
     geometry = "360x4-14+48"

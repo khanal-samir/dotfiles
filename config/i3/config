@@ -118,6 +118,8 @@ bindsym $mod+a focus parent
 
 # Power menu
 bindsym $mod+Shift+x exec --no-startup-id ~/.config/polybar/forest/scripts/powermenu.sh
+bindsym Mod4+l exec --no-startup-id ~/.config/i3/scripts/lock.sh
+bindsym Control+$mod+l exec --no-startup-id ~/.config/i3/scripts/lock.sh
 
 # Polybar theme picker
 bindsym $mod+t exec --no-startup-id ~/.config/polybar/pick.sh
