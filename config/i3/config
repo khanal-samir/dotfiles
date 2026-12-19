@@ -55,6 +55,7 @@ bindsym $mod+o exec --no-startup-id gtk-launch "$(xdg-settings get default-web-b
 bindsym $mod+d exec --no-startup-id ~/.config/rofi/launchers/type-3/launcher.sh
 bindsym $mod+Shift+d exec --no-startup-id ~/.config/rofi/launchers/type-1/launcher.sh
 bindsym $mod+slash exec --no-startup-id ~/.config/rofi/scripts/i3-keys.sh
+bindsym $mod+Tab exec --no-startup-id ~/.config/i3/scripts/window-picker.sh
 bindsym $mod+c exec --no-startup-id zed
 bindsym $mod+s exec --no-startup-id slack, [class="(?i)^slack$"] focus
 bindsym $mod+p exec --no-startup-id ~/.local/bin/herdr-app, [class="^herdr-app$"] focus
@@ -65,16 +66,16 @@ bindsym $mod+q kill
 bindsym $mod+Shift+q kill
 
 # Focus windows - Vim style
-bindsym $mod+h focus left
-bindsym $mod+j focus down
-bindsym $mod+k focus up
-bindsym $mod+l focus right
+bindsym $mod+h fullscreen disable, focus left
+bindsym $mod+j fullscreen disable, focus down
+bindsym $mod+k fullscreen disable, focus up
+bindsym $mod+l fullscreen disable, focus right
 
 # Focus windows - Arrow keys
-bindsym $mod+Left focus left
-bindsym $mod+Down focus down
-bindsym $mod+Up focus up
-bindsym $mod+Right focus right
+bindsym $mod+Left fullscreen disable, focus left
+bindsym $mod+Down fullscreen disable, focus down
+bindsym $mod+Up fullscreen disable, focus up
+bindsym $mod+Right fullscreen disable, focus right
 
 # Move focused window - Vim style
 bindsym $mod+Shift+h move left
