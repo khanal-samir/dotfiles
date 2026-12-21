@@ -3,3 +3,10 @@
 i3-msg -q 'exec --no-startup-id ~/.config/picom/restart.sh'
 i3-msg -q 'exec --no-startup-id ~/.config/polybar/start.sh'
 ~/.config/i3/scripts/wallpaper.sh restore
+
+# Plugging in a USB-C/HDMI monitor can fire this before the monitor is ready, so autorandr
+# picks "laptop" and never looks again. Re-check once a few seconds later.
+# (No loop: if nothing changed, autorandr doesn't switch and this hook doesn't run again.)
+if [ "$AUTORANDR_CURRENT_PROFILE" = "laptop" ]; then
+  ( sleep 5; autorandr --change --default laptop ) >/dev/null 2>&1 &
+fi
