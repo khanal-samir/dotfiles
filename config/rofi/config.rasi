@@ -50,7 +50,7 @@ element {
 
 element selected {
   background-color: @selected;
-  text-color: #11111b;
+  text-color: #000003;
 }
 
 element-icon {
