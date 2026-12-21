@@ -142,6 +142,10 @@ set $ws8 "8"
 set $ws9 "9"
 set $ws10 "10"
 
+# Workspace 1 on the laptop screen, 2 on the external monitor (falls back to the laptop if none)
+workspace $ws1 output eDP-1
+workspace $ws2 output DP-1 HDMI-1 eDP-1
+
 
 
 # Switch workspaces
