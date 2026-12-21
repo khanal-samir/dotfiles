@@ -61,7 +61,7 @@
     foreground = "#C2C5C9"
     highlight = "#6B6A69"
     frame_color = "#1E1F22"
-    timeout = 4
+    timeout = 10
 
 # Normal: forest dark with cyan accent title
 [urgency_normal]
@@ -69,7 +69,7 @@
     foreground = "#F7F9FB"
     highlight = "#C2C5C9"
     frame_color = "#2C2D31"
-    timeout = 6
+    timeout = 10
 
 # Critical: red frame, stays until clicked
 [urgency_critical]
@@ -77,7 +77,7 @@
     foreground = "#F7F9FB"
     frame_color = "#DBDFE5"
     highlight = "#ECEEF1"
-    timeout = 0
+    timeout = 10
 
 # One sound per notification
 [play_sound]
