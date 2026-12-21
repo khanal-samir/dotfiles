@@ -12,14 +12,14 @@ configuration {
 
 * {
   font: "Inter Medium 11";
-  bg:       #1a1b26F2;
-  bg-alt:   #24283b;
-  surface:  #292e42;
-  fg:       #c0caf5;
-  muted:    #565f89;
-  blue:     #7aa2f7;
-  magenta:  #bb9af7;
-  red:      #f7768e;
+  bg:       #000003F2;
+  bg-alt:   #111214;
+  surface:  #1E1F22;
+  fg:       #F7F9FB;
+  muted:    #A5A6A9;
+  blue:     #929497;
+  magenta:  #C2C5C9;
+  red:      #DBDFE5;
   background-color: transparent;
   text-color: @fg;
 }

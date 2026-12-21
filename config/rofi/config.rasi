@@ -7,10 +7,10 @@ configuration {
 
 * {
   font: "JetBrainsMono Nerd Font 12";
-  background: #1e1e2e;
-  background-alt: #313244;
-  foreground: #cdd6f4;
-  selected: #89b4fa;
+  background: #000003;
+  background-alt: #111214;
+  foreground: #F7F9FB;
+  selected: #929497;
 }
 
 window {

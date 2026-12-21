@@ -1,0 +1,28 @@
+# Mono (black/grey)
+[colors.primary]
+background = '#000003'
+foreground = '#F7F9FB'
+[colors.cursor]
+text = '#000003'
+cursor = '#A7A6A7'
+[colors.selection]
+text = '#000003'
+background = '#929497'
+[colors.normal]
+black = '#000004'
+red = '#54585F'
+green = '#6B6A69'
+yellow = '#757576'
+blue = '#929497'
+magenta = '#A4A7AC'
+cyan = '#AFB2B7'
+white = '#ECEEF1'
+[colors.bright]
+black = '#A5A6A9'
+red = '#5D626B'
+green = '#7C7B79'
+yellow = '#888889'
+blue = '#C2C5C9'
+magenta = '#DBDFE5'
+cyan = '#E9EDF4'
+white = '#ECEEF1'

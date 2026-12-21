@@ -1,0 +1,9 @@
+/* Mono (black/grey) */
+* {
+    background:     #000003F2;
+    background-alt: #000004FF;
+    foreground:     #F7F9FBFF;
+    selected:       #929497FF;
+    active:         #6B6A69FF;
+    urgent:         #54585FFF;
+}
